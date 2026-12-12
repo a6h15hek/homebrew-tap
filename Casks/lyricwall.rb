@@ -1,6 +1,6 @@
 cask "lyricwall" do
   version "1.2.0"
-  sha256 "4cecb8b98e3040dc9b74f4e0550d964e04d12492feeafc83e9d45a54ae5859a0"
+  sha256 "4deb33d18bd892f6f02b761944da78c9224e36c675359ba9f8274438c1c943dd"
 
   url "https://github.com/a6h15hek/lyricwall/releases/download/v#{version}/LyricWall-#{version}-macOS.zip"
   name "LyricWall"
